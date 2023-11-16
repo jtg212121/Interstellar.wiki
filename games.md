@@ -1,1 +1,1 @@
-[games](login.algebrayxz.net)
+[games](login.algebrayxz.com/go)
